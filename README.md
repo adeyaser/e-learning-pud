@@ -18,3 +18,16 @@ View your app in AI Studio: https://ai.studio/apps/drive/1pmgfdZdlUSmV_cbGaUhREK
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+## Deploy to Vercel
+
+- Option A — via Vercel web UI:
+   - Push this repository to GitHub/GitLab/Bitbucket and connect it in the Vercel dashboard.
+   - Use the build command: `npm run build` and the output directory: `dist`.
+   - Add `GEMINI_API_KEY` as an environment variable in the project settings.
+
+- Option B — via CLI:
+   - Build the app: `npm run build`
+   - Deploy: `npx vercel --prod`
+
+Vercel will serve the files from `dist`. The included `vercel.json` configures the static build and routes all paths to `index.html` for client-side routing.
